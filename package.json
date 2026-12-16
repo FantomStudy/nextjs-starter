@@ -11,16 +11,16 @@
     "fmt": "oxfmt"
   },
   "dependencies": {
-    "next": "16.5.0",
+    "next": "16.5.2",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
-    "@types/react": "^19.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19",
-    "oxfmt": "^0.81.0",
-    "oxlint": "^1.96.0",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
     "oxlint-tsgolint": "^7.0.2009",
     "typescript": "^7.0.2"
   },
